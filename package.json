@@ -1,0 +1,29 @@
+{
+  "name": "dhurandar",
+  "displayName": "Dhurandar by Sudip",
+  "description": "Official support for Dhurandar language.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "dhurandar",
+      "aliases": ["Dhurandar", "dhurandar"],
+      "extensions": [".pakkimkc"],
+      "configuration": "./language-configuration.json",
+      "icon": {
+      "light": "https://res.cloudinary.com/dozupkvv3/image/upload/v1774553008/267_bpjw81.webp", 
+      "dark": "https://res.cloudinary.com/dozupkvv3/image/upload/v1774553008/267_bpjw81.webp"
+    }
+    }],
+    "grammars": [{
+      "language": "dhurandar",
+      "scopeName": "source.dhurandar",
+      "path": "./syntaxes/dhurandar.tmLanguage.json"
+    }]
+  }
+}

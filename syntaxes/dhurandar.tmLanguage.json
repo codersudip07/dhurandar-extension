@@ -1,0 +1,47 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "Dhurandar",
+	"patterns": [
+  {
+    "name": "keyword.control.dhurandar",
+    "match": "\\b(agar|yalina|agyaGandu|hamza ali mazari)\\b"
+  },
+  {
+    "name": "keyword.declaration.dhurandar",
+    "match": "\\b(oye sun|uzair|jamali)\\b"
+  },
+  {
+    "name": "entity.name.function.dhurandar",
+    "match": "\\b(hamzaKiDiary)\\b"
+  },
+  {
+    "name": "string.quoted.double.dhurandar",
+    "begin": "\"",
+    "end": "\""
+  },
+  {
+    "name": "constant.numeric.dhurandar",
+    "match": "\\b[0-9]+\\b"
+  }
+],
+	"repository": {
+		"keywords": {
+			"patterns": [{
+				"name": "keyword.control.dhurandar",
+				"match": "\\b(if|while|for|return)\\b"
+			}]
+		},
+		"strings": {
+			"name": "string.quoted.double.dhurandar",
+			"begin": "\"",
+			"end": "\"",
+			"patterns": [
+				{
+					"name": "constant.character.escape.dhurandar",
+					"match": "\\\\."
+				}
+			]
+		}
+	},
+	"scopeName": "source.dhurandar"
+}
